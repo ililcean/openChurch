@@ -1,0 +1,20 @@
+{
+  "name": "churchmap-scraper",
+  "version": "2.0.0",
+  "description": "Data scraper for Bulgarian temples from hramove.bg",
+  "type": "module",
+  "scripts": {
+    "scrape": "node scraper.js",
+    "scrape:dry": "node scraper.js --dry-run",
+    "scrape:range": "node scraper.js --start 1 --end 100",
+    "upload": "node upload.js",
+    "upload:dry": "node upload.js --dry-run"
+  },
+  "dependencies": {
+    "axios": "^1.6.0",
+    "cheerio": "^1.0.0-rc.12",
+    "dotenv": "^16.3.1",
+    "form-data": "^4.0.0",
+    "p-limit": "^4.0.0"
+  }
+}

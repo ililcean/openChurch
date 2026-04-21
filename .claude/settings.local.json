@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cd frontend:*)",
+      "Bash(npm run:*)",
+      "Bash(cd backend:*)",
+      "WebFetch(domain:lucide.dev)",
+      "WebFetch(domain:www.hramove.bg)",
+      "Bash(node:*)",
+      "Bash(curl:*)",
+      "Bash(grep:*)",
+      "Bash(npm start:*)"
+    ]
+  }
+}
